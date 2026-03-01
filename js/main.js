@@ -26,7 +26,7 @@ function navHTML() {
       <li class="nav-drop" id="resDrop">
         <a href="${R}research.html">Research</a>
         <ul class="drop-menu">
-          <li><a href="${R}research/nanomedicine.html">🔬 Nanomedicine &amp; Nanomachines</a></li>
+          <li><a href="${R}research/nanomedicine.html">🔬 Nanomedicine &amp; Nanomolecules, Nanoparticles &amp; Nanomachines</a></li>
           <li><a href="${R}research/covid.html">🦠 COVID-19 Epidemiology</a></li>
           <li><a href="${R}research/cancer.html">🎗️ Cancer Biology</a></li>
           <li><a href="${R}research/forensics.html">🔎 Forensic DNA Science</a></li>
