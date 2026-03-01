@@ -50,6 +50,12 @@ function footerHTML() {
       <div class="footer-brand">
         <h3>Dr. Richard S. Gunasekera</h3>
         <p>Research Professor of Science, Technology, Biological Sciences, Biochemistry &amp; Health at Biola University. Bridging faith and science through rigorous research in nanomedicine, genomics, cancer biology, and forensic science.</p>
+        <p style="font-size:.82rem;color:rgba(255,255,255,.55);margin:.5rem 0 .25rem;">
+          <a href="mailto:richard.guna@biola.edu" style="color:rgba(255,255,255,.7);">richard.guna@biola.edu</a>
+        </p>
+        <p style="font-size:.82rem;color:rgba(255,255,255,.55);margin:0 0 1rem;">
+          <a href="mailto:richgun01@gmail.com" style="color:rgba(255,255,255,.7);">richgun01@gmail.com</a>
+        </p>
         <div class="footer-socials">
           <a href="https://www.linkedin.com/in/richard-gunasekera-a399b727/" target="_blank" rel="noopener" title="LinkedIn">in</a>
           <a href="https://www.researchgate.net/profile/Richard-Gunasekera" target="_blank" rel="noopener" title="ResearchGate">RG</a>
